@@ -1,0 +1,18 @@
+databricks:
+  datasource:
+    jdbcUrl: jdbc:postgresql://localhost:5433/databricks_demo
+    username: demo
+    password: demo
+    driver-class-name: org.postgresql.Driver
+
+spring:
+  datasource:
+    jdbc-url: jdbc:postgresql://localhost:5432/pg_demo
+    username: user
+    password: password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+      show-sql: true

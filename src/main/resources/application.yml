@@ -1,0 +1,19 @@
+app:
+  version: 1.0.0
+
+server:
+  port: 9011
+  tomcat:
+    relaxed-query-chars: '|,{,},[,]'
+
+spring:
+  profiles:
+    active: dev
+  application:
+    name: databricks_demo
+    version: 1.0.0
+
+  servlet:
+    multipart:
+      max-file-size: 100MB
+    max-request-size: 100MB
